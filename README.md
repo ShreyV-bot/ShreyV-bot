@@ -1,13 +1,13 @@
 <div align="center">
 
   <!-- Main Portfolio Banner from ./assets/ -->
-  <a href="https://https://shrey-vishwakarma.vercel.app/">
+  <a href="https://shrey-vishwakarma.vercel.app/">
     <img src="./assets/Portfolio.png" alt="SYS.ARCHITECT Banner" width="100%" />
   </a>
   <br><br>
 
   <!-- Self-Hosted Animated SVG Header from ./assets/ (Never breaks!) -->
-  <a href="https://https://shrey-vishwakarma.vercel.app/">
+  <a href="https://shrey-vishwakarma.vercel.app/">
     <img src="./assets/header-telemetry.svg" alt="SYS.ARCHITECT Telemetry" width="100%" />
   </a>
 
@@ -18,7 +18,7 @@
 
   <!-- Live Deployment & Uplink Links -->
   <p align="center">
-    <a href="https://https://shrey-vishwakarma.vercel.app/"><kbd><b>🌐 SYS.ARCHITECT // https://shrey-vishwakarma.vercel.app/</b></kbd></a>
+    <a href="https://shrey-vishwakarma.vercel.app/"><kbd><b>🌐 SYS.ARCHITECT // shrey-vishwakarma.vercel.app/</b></kbd></a>
       •  
     <a href="https://iitj-3d-room.vercel.app"><kbd><b>🏠 3D DIGITAL TWIN // iitj-3d-room.vercel.app</b></kbd></a>
   </p>
